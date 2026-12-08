@@ -1,0 +1,143 @@
+{
+  "brand": "Tau",
+  "brand_url": "https://get-tau.com",
+  "accent": "6d5dfb",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "connected": true,
+  "connection_url": "https://get-tau.com/pricing",
+  "license": "MIT",
+  "install_github": "Run these at the Claude Code prompt. The marketplace adds both skills under one plugin.",
+  "install_update": "Pull the latest commit (or re-download), then refresh the marketplace and rerun the quick start to confirm the output still matches the examples.",
+  "sponsor": "Tau maintains these MIT-licensed skills. You can support the project by starring it or sharing a synthetic example of a reconciliation or reporting issue.",
+  "official_related": true,
+  "keyword": "Job search tracking",
+  "title": "Tau - Job Search Tracking and Application History Claude Skills",
+  "subscription": "Starter ($49/month) supports up to 5 applications a day and 100 a month. Pro ($99/month) supports up to 10 a day and 300 a month. Max ($199/month) supports up to 15 a day. You approve each application by default and can enable Autopilot on Pro and Max. The card-required 5-day free trial supports up to 5 a day on every plan. Prices exclude tax.",
+  "marketplace": {
+    "name": "tau-application-history",
+    "plugin": "tau-application-history",
+    "version": "0.1.0",
+    "author": "Tau (Oria One Inc.)",
+    "description": "Reconcile supplied job application snapshots and report observed outcomes for a dated application cohort.",
+    "github_repo": "ArsenOria/tau-application-history-skills",
+    "published": true
+  },
+  "install_extracted": "Download or clone this repository. Add the repository root as a local marketplace, then install the plugin. See the [example inputs and installed runs](examples/README.md).",
+  "install_package": "For a client supporting individual skill uploads, zip one skill folder with this repository's LICENSE and NOTICE. Keep its SKILL.md, scripts and references together.",
+  "intro": "Reconcile your job application history and measure observed outcomes by cohort using open-source Claude skills from",
+  "alt": "The local skills reconcile a synthetic application history and report a dated cohort. An illustration shows the separate Tau LinkedIn Easy Apply workflow.",
+  "capabilities": [
+    [
+      "Merge supplied snapshots by application ID and observation time",
+      true,
+      true
+    ],
+    [
+      "Report latest observed statuses and recorded outcomes for a dated cohort",
+      true,
+      true
+    ],
+    [
+      "Find matching LinkedIn Easy Apply jobs using your resume",
+      false,
+      true
+    ],
+    [
+      "Submit approved Easy Apply applications from your LinkedIn account",
+      false,
+      true
+    ],
+    [
+      "Auto-submit eligible LinkedIn Easy Apply applications (Pro and Max)",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the local skills to reconcile snapshots and measure observed outcomes. Tau separately finds and submits matching LinkedIn Easy Apply applications.",
+  "manual": "Copy the application ID, date applied, observed status and observation time from your records. Sort by observation time, resolve conflicting rows and count the chosen cohort.",
+  "connection": "The skills read your normalized local inputs and print Markdown. The hosted Tau application workflow runs separately on your connected LinkedIn account.",
+  "overview": "LinkedIn documents a [Job tracker](https://www.linkedin.com/help/linkedin/answer/a8684146) where stages update automatically through Easy Apply submission and can be updated manually for applications on company sites. It also documents [how to request applicable account data](https://www.linkedin.com/help/linkedin/answer/a1339364/downloading-your-account-data?lang=en). Copy the relevant verified observations into the repository’s normalized format.\n\n- [Application Snapshot Reconcile](skills/application-snapshot-reconcile/SKILL.md) merges supplied snapshots by application ID and observation time and retains input row references.\n- [Application Cohort Report](skills/application-cohort-report/SKILL.md) counts latest statuses and explicitly observed outcomes for a stated application-date window and cutoff.",
+  "quick_start_heading": "Reconcile synthetic snapshots and report a dated cohort",
+  "quick_start": "Run from the repository root with Python 3.9 or newer.\n\n```sh\npython3 -B skills/application-snapshot-reconcile/scripts/reconcile_snapshots.py examples/snapshots.json\npython3 -B skills/application-cohort-report/scripts/report_cohort.py examples/snapshots.json\n```\n\nThe [reconciliation](examples/reconciliation.md) finds 8 IDs in 12 source rows and retains 11 distinct observations. The [cohort report](examples/cohort-report.md) counts 5 November applications as of noon UTC on December 5. One rejected application has a recorded earlier interview.",
+  "installed_audit": "Copy the [synthetic snapshots](examples/snapshots.json) into a working folder and open Claude Code there.\n\n> Use the application-snapshot-reconcile skill with snapshots.json. Run its script and return the full Markdown.\n\n> Use the application-cohort-report skill with snapshots.json. Run its script and return the full Markdown.\n\nCompare with the [examples and recorded Claude Code responses](examples/README.md).",
+  "skills": [
+    {
+      "path": "skills/application-snapshot-reconcile/SKILL.md",
+      "name": "Application Snapshot Reconcile",
+      "ask": "What is the latest observed state for each application ID across my snapshots?",
+      "output": "Chronological application history, latest states and original observation row references."
+    },
+    {
+      "path": "skills/application-cohort-report/SKILL.md",
+      "name": "Application Cohort Report",
+      "ask": "How many applications in my date window reached each observed outcome by my cutoff?",
+      "output": "Markdown cohort report with separate status and milestone counts, shares and member IDs."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Prepare observations",
+      "report": "Normalized job application snapshot JSON and report dates",
+      "example": "examples/snapshots.json"
+    },
+    {
+      "task": "Reconcile snapshots",
+      "report": "Application history, latest statuses and known source rows",
+      "example": "examples/reconciliation.md"
+    },
+    {
+      "task": "Report observed outcomes",
+      "report": "Dated cohort with an explicit denominator and milestones",
+      "example": "examples/cohort-report.md"
+    }
+  ],
+  "export_note": "Copy relevant observations into the [normalized snapshot format](skills/application-snapshot-reconcile/references/snapshot-format.md). Use a stable application ID across copies and UTC timestamps for observation times.",
+  "csv_workflow": "Run snapshot reconciliation to review repeated rows and correct conflicting source records. Set the applied-date range and cutoff in the normalized JSON to report your cohort.",
+  "connector_workflow": "Tau finds matching LinkedIn Easy Apply jobs and submits from your connected account. You approve each application by default. Optional Pro and Max Autopilot submits eligible matches within your rules and plan limit. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "connect_steps": "1. Choose a [Tau plan](https://get-tau.com/pricing) and connect your LinkedIn account in Tau.\n2. Provide your reviewed resume there.\n3. Review the matching Easy Apply jobs or enable Autopilot if your plan supports it.\n\nSee the [connection guide](connector/README.md).",
+  "trust": "The Python scripts read supplied local files and make no network requests. Keep application records private and use synthetic data in public issues. **LinkedIn disallows site automation, and using Tau carries a risk that LinkedIn may restrict your account.** [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1341543)",
+  "limits": "The scripts accept the [normalized JSON format](skills/application-snapshot-reconcile/references/snapshot-format.md). Prepare rows locally from the data you have. The report covers supplied observations recorded through the cutoff. It keeps pending and unknown separate, includes both in the denominator when eligible, and counts each milestone only when observed. Use comparable applied-date ranges and observation windows when reviewing cohorts.",
+  "faq": [
+    {
+      "question": "How do I track job applications across several snapshots?",
+      "answer": "Give each application a stable ID and record its observed status, applied date and UTC observation time. Copy verified observations into the normalized JSON, then run reconciliation to inspect source rows and resolve conflicts."
+    },
+    {
+      "question": "Can I use a LinkedIn data download?",
+      "answer": "Prepare normalized JSON from the applicable verified records you already have. The repository reads its documented schema. Use the [LinkedIn account data guide](https://www.linkedin.com/help/linkedin/answer/a1339364/downloading-your-account-data?lang=en) for archive options."
+    },
+    {
+      "question": "What happens when two snapshots disagree?",
+      "answer": "The most recent UTC observation determines the latest state. Conflicting states at the same timestamp produce an error so you can verify the source rows. Repeated rows with the same status and time keep all original row numbers."
+    },
+    {
+      "question": "What is the denominator for observed interview or offer shares?",
+      "answer": "The denominator is the number of unique application IDs whose known applied dates fall within the selected range and whose observations exist by the cutoff. A milestone requires an explicit observation. Applications with a pending or unknown status still count when their dates qualify."
+    },
+    {
+      "question": "How do these skills fit with Tau?",
+      "answer": "Use the skills to review the records you prepare. Tau separately finds matching LinkedIn Easy Apply jobs and submits from your connected account. Approval is the default and optional Autopilot is available on Pro and Max. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)"
+    }
+  ],
+  "contributing": "Include synthetic application records, the command you ran, and expected and actual output. Read the [verification guide](tests/README.md).",
+  "related": [
+    {
+      "name": "Tau LinkedIn Job Search Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-job-search-skills",
+      "why": "Plan follow-up dates and draft follow-up emails."
+    },
+    {
+      "name": "Tau Job Applications per Day Skills",
+      "url": "https://github.com/ArsenOria/tau-job-applications-per-day-skills",
+      "why": "Use observed rates and available time to plan an application workload."
+    },
+    {
+      "name": "Tau LinkedIn Easy Apply Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-easy-apply-skills",
+      "why": "Prepare screening-question evidence for LinkedIn Easy Apply."
+    }
+  ]
+}

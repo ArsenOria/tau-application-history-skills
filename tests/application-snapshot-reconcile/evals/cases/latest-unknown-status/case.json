@@ -1,0 +1,7 @@
+{
+  "script": "skills/application-snapshot-reconcile/scripts/reconcile_snapshots.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

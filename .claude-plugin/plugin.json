@@ -1,0 +1,10 @@
+{
+  "name": "tau-application-history",
+  "description": "Reconcile supplied job application snapshots and report observed outcomes for a dated application cohort.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-application-history-skills"
+}

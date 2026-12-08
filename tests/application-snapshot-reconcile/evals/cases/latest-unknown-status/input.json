@@ -1,0 +1,28 @@
+{
+  "observations": [
+    {
+      "application_id": "E1",
+      "company": "Larkspur Capacity",
+      "role": "Operations Analyst",
+      "applied_on": null,
+      "observed_at": "2026-12-02T15:00:00Z",
+      "status": "offer"
+    },
+    {
+      "application_id": "E1",
+      "company": "Larkspur Capacity",
+      "role": "Operations Analyst",
+      "applied_on": null,
+      "observed_at": "2026-12-03T08:00:00Z",
+      "status": "unknown"
+    },
+    {
+      "application_id": "E1",
+      "company": "Larkspur Capacity",
+      "role": "Operations Analyst",
+      "applied_on": "2026-11-14",
+      "observed_at": "2026-12-02T15:00:00Z",
+      "status": "offer"
+    }
+  ]
+}

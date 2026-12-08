@@ -1,0 +1,7 @@
+{
+  "script": "skills/application-cohort-report/scripts/report_cohort.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

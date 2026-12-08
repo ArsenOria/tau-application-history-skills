@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Merge these application snapshots by the IDs I supplied.",
+    "Which record is latest for each application when the snapshots overlap?",
+    "Reconcile my local job search logs. Keep a source row for repeated observations."
+  ],
+  "should_not_trigger": [
+    "Email a recruiter about my pending applications.",
+    "Apply to these open jobs from my LinkedIn account.",
+    "What fraction of my November applications got offers by December 5?"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "skill-comparison",
+  "title": "Application History Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Merge snapshots and report November outcomes.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "application-snapshot-reconcile"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Source rows → unique observations",
+          "right": "12 → 11",
+          "kind": "good"
+        },
+        {
+          "text": "Stable application IDs",
+          "right": "8",
+          "kind": "brand"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "application-cohort-report"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "November cohort",
+          "right": "5 IDs",
+          "kind": "good"
+        },
+        {
+          "text": "Observed interview / offer",
+          "right": "1 / 1",
+          "kind": "info"
+        }
+      ]
+    }
+  ],
+  "left_footer": "Outcomes as of December 5, noon UTC. Synthetic records.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Starter",
+  "resume": "Example_Operations_Resume.pdf",
+  "daily_limit": 5,
+  "jobs": [
+    {
+      "title": "Operations Reporting Associate",
+      "company": "Stripe",
+      "where": "Portland · Remote",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Business Process Analyst",
+      "company": "Spotify",
+      "where": "United States · Hybrid",
+      "score": 89,
+      "logo": "spotify"
+    },
+    {
+      "title": "Program Operations Associate",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 87,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Matching roles for your approval",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Tau separately submits approved LinkedIn Easy Apply applications.",
+  "evidence": "Left counts and dates are from examples/reconciliation.md and examples/cohort-report.md. The illustrated Tau Starter cap and approved Easy Apply workflow were checked at get-tau.com/pricing and get-tau.com/linkedin-easy-apply-automation, 2026-12-08. Jobs, scores and approvals are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Application History Claude Skills",
+    "sub": "Reconcile snapshots and report observed job search outcomes.",
+    "chips": [
+      "application-snapshot-reconcile",
+      "application-cohort-report"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

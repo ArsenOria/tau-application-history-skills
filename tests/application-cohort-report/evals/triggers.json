@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Report the latest observed outcomes for my November applications as of December 5 UTC.",
+    "How many unique IDs had an explicit interview in my application cohort?",
+    "Use this history and my cutoff to count pending, unknown and rejected applications separately."
+  ],
+  "should_not_trigger": [
+    "Which application records duplicate the same timestamp?",
+    "How many jobs should I apply for per day?",
+    "Find current remote analyst jobs."
+  ]
+}

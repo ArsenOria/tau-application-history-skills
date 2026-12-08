@@ -1,0 +1,1 @@
+Use the application-cohort-report skill on snapshots.json. Run the exact bundled Python command as described in the skill, and return its complete raw Markdown stdout with no preamble, no code fence, and no edits.
